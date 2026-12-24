@@ -1,0 +1,54 @@
+media:
+  input: p
+  output: p
+content:
+  - name: portfolio
+    label: পোর্টফোলিও
+    type: file
+    path: content/portfolio.json
+    format: json
+    fields:
+      - name: videos
+        label: ভিডিও (সাইটেই চলবে)
+        type: object
+        list: true
+        fields:
+          - { name: id, label: "আইডি (ইংরেজিতে, ফাঁকা ছাড়া)", type: string, required: true }
+          - { name: title, label: "শিরোনাম", type: string, required: true }
+          - { name: client, label: "ক্লায়েন্ট", type: string }
+          - { name: desc, label: "বিবরণ", type: text }
+          - { name: dur, label: "সময় (যেমন 1:30)", type: string }
+          - { name: sec, label: "সময় সেকেন্ডে", type: number }
+          - { name: vertical, label: "খাড়া ভিডিও (রিল 9:16)", type: boolean }
+          - { name: cat, label: "ক্যাটাগরি", type: select, options: { values: [school, motion, health] } }
+          - { name: chips, label: "ট্যাগ", type: string, list: true }
+          - { name: poster, label: "থাম্বনেইল ছবি", type: image }
+          - { name: mp4, label: "ভিডিও ফাইল (MP4, ১০০ MB-এর কম)", type: file }
+          - { name: hls, label: "HLS প্লেলিস্ট (পুরনো ভিডিওর জন্য, নতুনে ফাঁকা রাখুন)", type: string }
+          - { name: showreel, label: "উপরের শোরিলে দেখাবে", type: boolean }
+      - name: links
+        label: Facebook/YouTube লিংকের ভিডিও
+        type: object
+        list: true
+        fields:
+          - { name: id, label: "আইডি", type: string, required: true }
+          - { name: title, label: "শিরোনাম", type: string, required: true }
+          - { name: client, label: "ক্লায়েন্ট", type: string }
+          - { name: desc, label: "বিবরণ", type: text }
+          - { name: dur, label: "সময়", type: string }
+          - { name: cat, label: "ক্যাটাগরি", type: select, options: { values: [school, motion, health] } }
+          - { name: chips, label: "ট্যাগ", type: string, list: true }
+          - { name: poster, label: "থাম্বনেইল ছবি", type: image }
+          - { name: url, label: "ভিডিওর লিংক", type: string, required: true }
+          - { name: platform, label: "প্ল্যাটফর্ম (Facebook বা YouTube)", type: string }
+      - name: websites
+        label: ওয়েবসাইট
+        type: object
+        list: true
+        fields:
+          - { name: title, label: "নাম", type: string, required: true }
+          - { name: client, label: "ক্লায়েন্ট", type: string }
+          - { name: desc, label: "বিবরণ", type: text }
+          - { name: url, label: "সাইটের লিংক", type: string, required: true }
+          - { name: image, label: "সাইটের ছবি", type: image }
+          - { name: chips, label: "ট্যাগ", type: string, list: true }
