@@ -20,25 +20,6 @@
    "showreel": true
   },
   {
-   "id": "rima-amh",
-   "title": "AMH টেস্ট কী, কেন করবেন?",
-   "client": "ডা. সামান্তা শেফিন রীমা",
-   "desc": "গাইনি বিশেষজ্ঞের টকিং-হেড রিল: পরিষ্কার কালার গ্রেড, ক্যাপশন আর তথ্য কার্ডে সহজ ব্যাখ্যা।",
-   "dur": "3:19",
-   "sec": 199,
-   "vertical": true,
-   "cat": "health",
-   "chips": [
-    "রিল",
-    "স্বাস্থ্য",
-    "9:16"
-   ],
-   "poster": "p/rima-amh.jpg",
-   "hls": "v/rima-amh/index.txt",
-   "mp4": "",
-   "showreel": false
-  },
-  {
    "id": "ziban-kyrle",
    "title": "Kyrle Disease: ত্বকে শক্ত গুটি আর চুলকানি",
    "client": "ডা. জীবন কৃষ্ণ রায়",
@@ -111,25 +92,6 @@
    ],
    "poster": "p/day-shift.jpg",
    "hls": "v/day-shift/index.txt",
-   "mp4": "",
-   "showreel": true
-  },
-  {
-   "id": "dr-rima",
-   "title": "প্রেগন্যান্সি টেস্ট কবে করবেন?",
-   "client": "ডা. সামান্তা শেফিন রীমা",
-   "desc": "গাইনি বিশেষজ্ঞের প্রশ্নোত্তর রিল: চ্যাট বাবল, ক্যালেন্ডার আর প্রোফাইল কার্ডে সহজ করে বোঝানো।",
-   "dur": "1:55",
-   "sec": 115,
-   "vertical": true,
-   "cat": "health",
-   "chips": [
-    "রিল",
-    "স্বাস্থ্য",
-    "9:16"
-   ],
-   "poster": "p/dr-rima.jpg",
-   "hls": "v/dr-rima/index.txt",
    "mp4": "",
    "showreel": true
   }
